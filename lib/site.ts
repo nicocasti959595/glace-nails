@@ -37,7 +37,7 @@ export const site = {
   facebook: "https://facebook.com/",
 
   // SEO
-  url: "https://glace-nails.vercel.app",
+  url: "https://demo-nails-v1.ideawebx.com",
   locale: "es_AR",
 };
 
